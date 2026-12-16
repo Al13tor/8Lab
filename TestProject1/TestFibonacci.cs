@@ -10,7 +10,7 @@ namespace TestProject1
         [Test]
         public void Fibonacci_Position10_Returns55()
         {
-            Assert.That(MathUtils.Fibonacci(10), Is.EqualTo(55));
+            Assert.That(MathUtils.Fibonacci(10), Is.EqualTo(550));
         }
 
         // Тест 2: Нулевая позиция
@@ -40,12 +40,6 @@ namespace TestProject1
         {
             // 93-е число Фибоначчи уже не влезает в тип long
             Assert.Throws<OverflowException>(() => MathUtils.Fibonacci(93));
-        }
-        // Ложный тест
-        [Test]
-        public void Fibonacci_BrokenTest_Fails()
-        {
-            Assert.That(MathUtils.Fibonacci(10), Is.EqualTo(999));
         }
     }
 }
