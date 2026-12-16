@@ -41,5 +41,11 @@ namespace TestProject1
             // 93-е число Фибоначчи уже не влезает в тип long
             Assert.Throws<OverflowException>(() => MathUtils.Fibonacci(93));
         }
+        // Ложный тест
+        [Test]
+        public void Fibonacci_BrokenTest_Fails()
+        {
+            Assert.That(MathUtils.Fibonacci(10), Is.EqualTo(999));
+        }
     }
 }
